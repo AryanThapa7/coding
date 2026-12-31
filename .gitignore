@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Compiled C programs and debug symbols
+*.dSYM/
+*.out
+.vscode/main
+
+# Dependencies and secrets
+node_modules/
+.env
